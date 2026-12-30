@@ -39,7 +39,6 @@ I am Chetan Gunvantarao Khadse an MCA (AI & ML) student at Ramdeobaba University
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChetanKhadse906)
 
 
-<!--
 **ChetanKhadse906/ChetanKhadse906** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
