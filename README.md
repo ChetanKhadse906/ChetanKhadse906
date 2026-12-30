@@ -1,4 +1,3 @@
-
 # 👋 Hello! I'm Chetan G Khadse
 
 ## About Me
@@ -38,28 +37,6 @@ I am Chetan Gunvantarao Khadse an MCA (AI & ML) student at Ramdeobaba University
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-khadse-9367432ab/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChetanKhadse906)
 
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChetanKhadse906&show_icons=true&theme=dark)
-
 ## 🔥 GitHub Streak Stats
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=ChetanKhadse906&theme=dark)
-
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChetanKhadse906&layout=compact&theme=dark)
-
----
-
-## Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-khadse-9367432ab/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChetanKhadse906)
-
-
-
+[![GitHub Streak](https://streak-stats.demolab.com/?user=ChetanKhadse906&theme=dark)](https://git.io/streak-stats)
