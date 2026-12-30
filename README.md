@@ -54,7 +54,14 @@ Here are some ideas to get you started:
  🛠 Technical Skills
 - Java
 - JavaScript
-- React
 - Node.js
 - MongoDB
 - MySQL
+
+
+
+
+## 📊 GitHub Stats
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChetanKhadse906&theme=dark)
+
