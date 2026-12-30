@@ -39,23 +39,28 @@ I am Chetan Gunvantarao Khadse an MCA (AI & ML) student at Ramdeobaba University
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChetanKhadse906)
 
 
-**ChetanKhadse906/ChetanKhadse906** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 📊 GitHub Statistics
 
-👋 Hello! I'm Chetan Khadse
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChetanKhadse906&show_icons=true&theme=dark)
 
-🚀 About Me
-- MCA (AI & ML) Student
-- Learning DSA and MERN Stack
-- Passionate about Software Development
+## 🔥 GitHub Streak Stats
 
- 🛠 Technical Skills
-- Java
-- JavaScript
-- Node.js
-- MongoDB
-- MySQL
+![GitHub Streak](https://streak-stats.demolab.com/?user=ChetanKhadse906&theme=dark)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChetanKhadse906&layout=compact&theme=dark)
+
+---
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-khadse-9367432ab/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChetanKhadse906)
+
 
 
 
