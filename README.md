@@ -63,11 +63,3 @@ I am Chetan Gunvantarao Khadse an MCA (AI & ML) student at Ramdeobaba University
 
 
 
-
-
-
-## 🔥 GitHub Streak Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=ChetanKhadse906&theme=dark)](https://git.io/streak-stats)
-
-
